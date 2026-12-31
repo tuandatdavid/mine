@@ -44,6 +44,7 @@ modules:
         - cuteneko/waydroid-helper
         - bieszczaders/kernel-cachyos-addons
         - trixieua/morewaita-icon-theme
+        - daniel-g-carrasco/wayland-scroll-factor
     install:
       allow-erasing: true
       packages:
@@ -73,6 +74,7 @@ modules:
         - scx-tools
         - morewaita-icon-theme
         - pam-devel
+        - wayland-scroll-factor
     remove:
       packages:
        - zram-generator-defaults
